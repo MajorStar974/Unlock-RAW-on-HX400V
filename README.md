@@ -64,6 +64,16 @@ Confirmed on a real HX400V (firmware 2.10) on 6 and 9 December 2026.
 | **Wi-Fi remote shutter** | ⚠️ Tool built; uses the camera's official "Smart Remote" Wi-Fi API (port 10000). Not yet run successfully in the camera's "Control with Smartphone" mode. |
 | **Lossless RAW** | ❌ The ARW is Sony's lossy compressed format. No lossless path found in the firmware ([docs/11](docs/11-raw-sans-perte.md)). |
 
+## Help wanted
+
+RAW+JPEG works. Two follow-ups would really help, and contributions are welcome.
+
+**Extra fine (XFine).** The firmware knows a JPEG quality above Fine: `0x01070014 = 02`. It has never been tried on a camera, and the Quality menu does not show it. Leads: [docs/13](docs/13-raw-au-menu-natif.md) and [analyses/rapports/HX400V-EXFINE.md](analyses/rapports/HX400V-EXFINE.md).
+
+**Pure, lossless RAW.** The file we get is Sony's lossy compressed RAW (11-bit codes, one byte per photosite). No uncompressed or lossless setting was found in firmware 2.10. What was searched, and what is still open: [docs/11](docs/11-raw-sans-perte.md).
+
+Another HX400V, another firmware, or a Sony compact of the same generation is already useful data. Open an [issue](https://github.com/MajorStar974/Unlock-RAW-on-HX400V/issues) or a pull request. The license is GNU GPL v3, so what you add stays free.
+
 ---
 
 ## Quick start

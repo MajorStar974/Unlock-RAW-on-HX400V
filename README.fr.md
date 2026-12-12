@@ -66,6 +66,16 @@ Confirmé sur un vrai HX400V (firmware 2.10) les 6 et 9 décembre 2026.
 | **Déclencheur à distance Wi-Fi** | ⚠️ Outil fait ; utilise l'API Wi-Fi « Smart Remote » officielle (port 10000). Pas encore utilisé avec succès dans le mode « Commande via smartphone ». |
 | **RAW sans perte** | ❌ L'ARW est au format compressé avec perte de Sony. Aucun chemin sans perte trouvé dans le firmware ([docs/11](docs/11-raw-sans-perte.md)). |
 
+## Participer
+
+Le RAW+JPEG marche. Deux suites seraient vraiment utiles, et de l'aide est bienvenue.
+
+**Extra fine (XFine).** Le firmware connaît une qualité JPEG au-dessus de Fine : `0x01070014 = 02`. Elle n'a jamais été essayée sur un boîtier, et le menu Qualité ne la montre pas. Piste : [docs/13](docs/13-raw-au-menu-natif.md) et [analyses/rapports/HX400V-EXFINE.md](analyses/rapports/HX400V-EXFINE.md).
+
+**RAW pur, sans perte.** Le fichier obtenu est le RAW Sony compressé avec perte (11 bits, un octet par photosite). Aucun réglage « non compressé » ni « sans perte » n'a été trouvé dans le firmware 2.10. Ce qui a été cherché, et ce qui reste ouvert : [docs/11](docs/11-raw-sans-perte.md).
+
+Un autre HX400V, un autre firmware, ou un compact Sony de la même génération, c'est déjà une donnée. Ouvre une [issue](https://github.com/MajorStar974/Unlock-RAW-on-HX400V/issues) ou une pull request. La licence est la GNU GPL v3 : ce que tu ajoutes reste libre.
+
 ---
 
 ## Démarrage rapide
