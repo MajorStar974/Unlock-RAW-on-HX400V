@@ -21,8 +21,8 @@
 
 | | |
 |---|---|
-| ![Écran du boîtier affichant RAW+J](docs/images/raw-j-screen.jpg) | ![Un .ARW à côté de chaque .JPG](docs/images/arw-files.jpg) |
-| L'écran du boîtier affiche **RAW+J** | Un vrai **`.ARW`** apparaît à côté de chaque `.JPG` |
+| ![Écran du boîtier affichant RAW+J](docs/images/raw-j-screen.jpg) | ![Aperçu JPEG contenu dans l'ARW](docs/images/DSC05296.jpg) |
+| L'écran du boîtier affiche **RAW+J** | Aperçu contenu dans [DSC05296.ARW](docs/images/DSC05296.ARW) (20 Mo). GitHub n'affiche pas le fichier RAW lui-même. |
 
 ---
 

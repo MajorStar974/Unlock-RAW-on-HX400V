@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ![Camera screen showing RAW+J](docs/images/raw-j-screen.jpg) | ![An .ARW next to each .JPG](docs/images/arw-files.jpg) |
-| The camera's own display shows **RAW+J** | A real **`.ARW`** lands next to each `.JPG` |
+| ![Camera screen showing RAW+J](docs/images/raw-j-screen.jpg) | ![JPEG preview stored inside the ARW](docs/images/DSC05296.jpg) |
+| The camera's own display shows **RAW+J** | Preview inside [DSC05296.ARW](docs/images/DSC05296.ARW) (20 MB). GitHub does not display the RAW file itself. |
 
 ---
 
