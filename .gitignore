@@ -1,0 +1,30 @@
+# Jamais dans ce dépôt : firmware Sony, sauvegardes, photos, binaires.
+*.ARW
+*.arw
+*.JPG
+*.jpg
+*.bin
+*.dat
+*.so
+*.elf
+*.img
+*.ext2
+*.tar
+Backup*.json
+Backup*.bin
+firmware*/
+__pycache__/
+*.pyc
+sauvegardes-hx400v/
+
+# Brouillons de messages. Ils ne partent pas avec le dépôt public.
+mail/
+
+# Exception : les photos de preuve du README, ajoutées volontairement dans docs/images/.
+# Exception: proof photos for the README, added on purpose under docs/images/.
+!docs/images/
+!docs/images/*.jpg
+!docs/images/*.JPG
+!docs/images/*.jpeg
+!docs/images/*.png
+!docs/images/*.gif

@@ -1,0 +1,16 @@
+# Images du README / README images
+
+Déposez ici les photos de preuve, avec ces noms exacts (ou changez les liens dans
+`README.md` / `README.fr.md`) :
+
+Drop the proof photos here, using these exact names (or edit the links in
+`README.md` / `README.fr.md`):
+
+| Fichier / File | Contenu attendu / Expected content |
+|---|---|
+| `raw-j-screen.jpg` | L'écran du boîtier affichant « RAW+J » / The camera screen showing "RAW+J" |
+| `arw-files.jpg` | `.ARW` et `.JPG` côte à côte (écran du boîtier ou explorateur de fichiers) / `.ARW` next to `.JPG` |
+| `panel.jpg` | Le panneau de contrôle dans un navigateur / The control panel in a browser |
+
+Formats acceptés : `.jpg`, `.jpeg`, `.png`, `.gif`. Les autres `*.jpg` du dépôt restent ignorés
+(photos privées) ; seul ce dossier est suivi.
