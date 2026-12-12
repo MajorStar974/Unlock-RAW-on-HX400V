@@ -70,8 +70,12 @@ Confirmé sur un vrai HX400V (firmware 2.10) les 6 et 9 décembre 2026.
 
 ## Démarrage rapide
 
-**Prérequis :** un HX400V jailbreaké avec OpenMemories: Tweak, telnet actif, sur le même réseau que
-ton PC. Voir [docs/02](docs/02-prerequis-et-connexion.md). **Sauvegarde ton backup complet d'abord**
+**Prérequis :** un HX400V jailbreaké avec OpenMemories: Tweak. Dans l'app, onglet Developer,
+coche **Wi-Fi**, **Telnet** (port 23, c'est lui que les outils utilisent) et **ADB** (port 5555,
+pour voir les fichiers sur la carte). Connecte le boîtier au même Wi-Fi que le PC : le routeur
+lui donne alors une adresse. `192.168.0.30` dans les exemples est celle d'un réseau précis. La
+tienne dépend de ta configuration, et elle change. Voir
+[docs/02](docs/02-prerequis-et-connexion.md). **Sauvegarde ton backup complet d'abord**
 ([docs/03](docs/03-activer-le-raw.md)).
 
 **Le plus simple — le panneau de contrôle** (une page dans ton navigateur : état du boîtier, coche ce
@@ -82,7 +86,7 @@ que tu veux, clique Patcher) :
 ```
 
 Puis ouvre `http://127.0.0.1:8765/` s'il ne s'ouvre pas tout seul. Remplace `192.168.0.30` par
-l'adresse de ton boîtier.
+l'adresse que le Wi-Fi a donnée à ton boîtier.
 
 **En ligne de commande :**
 

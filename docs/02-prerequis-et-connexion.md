@@ -12,20 +12,35 @@
 ## Le jailbreak (prérequis)
 
 Le boîtier doit déjà être ouvert par **OpenMemories: Tweak** (version 0.11 sur le boîtier de
-référence), qui donne :
+référence). L'app s'ouvre dans la liste des applications du boîtier. Onglet **Developer** :
 
-- un **shell root par telnet** (port 23) côté n15, là où tourne `im.elf` ;
-- **adb** (port 5555) côté Android, qui voit la carte mémoire ;
-- l'accès en écriture à la mémoire des processus (`/proc/<pid>/mem`), utilisé pour le patch mémoire
-  essayé en premier.
+1. **Enable Wi-Fi.** Le boîtier rejoint le Wi-Fi du routeur. C'est ce Wi-Fi qui lui attribue une
+   adresse. Sans cette case, les outils n'ont rien à joindre.
+2. **Enable Telnet.** Tweak ouvre un shell root sur le **port 23**. Les outils de ce dépôt
+   (`panneau.sh`, `raw_exfine_live.py`) passent par là : `bk.elf` tourne dans ce shell, côté n15,
+   là où tourne `im.elf`.
+3. **Enable ADB.** Tweak ouvre **adb sur le port 5555**, côté Android. Il sert à voir la carte
+   (`/mnt/sdcard/DCIM/100MSDCF/`). Le RAW lui-même s'active par le telnet, pas par adb.
+
+Allonge le délai d'extinction automatique du boîtier : la veille coupe le Wi-Fi, donc le telnet
+et l'adb avec lui.
 
 Ce dépôt ne décrit pas l'installation de Tweak : elle se fait avec les outils du projet OpenMemories
 (installation d'application PMCA sur le boîtier). **[inféré : non refait pendant cette session]**
 
-## Réseau : ce qui a marché le 6 décembre
+## Réseau : l'adresse n'est pas fixe
 
-- Le boîtier était connecté au **réseau local**. Dans les exemples, son adresse est **`192.168.0.30`** : remplace-la par la tienne.
-- Telnet 23 et adb 5555 répondaient tous les deux sur cette adresse.
+`192.168.0.30` dans les commandes est **un exemple**. C'est l'adresse qu'un routeur a donnée au
+boîtier le 6 décembre 2026. La tienne dépend du réseau : un autre routeur, un autre jour, une autre
+adresse. Le boîtier ne choisit pas `192.168.0.30`. Le Wi-Fi la lui fournit quand la case Wi-Fi de
+Tweak est cochée et qu'il est connecté au même réseau que le PC.
+
+Pour la trouver : la liste des clients du routeur, ou le balayage plus bas. Puis remplace
+`192.168.0.30` dans chaque commande.
+
+Ce qui a marché le 6 décembre :
+
+- Boîtier et PC sur le même Wi-Fi. Telnet 23 et adb 5555 répondaient sur l'adresse attribuée.
 - Le PC a trouvé le boîtier une fois connecté lui aussi à ce Wi-Fi (une antenne Wi-Fi a été ajoutée
   pendant la session). Qu'une connexion filaire seule au même routeur suffise n'a pas été vérifié.
   **[non vérifié]**

@@ -127,7 +127,7 @@ Sections : `.text` `0x1a15b0` (taille `0xc087e4`), `.rodata` `0xda9da0`, `.data.
 | Processus de prise de vue | `im.elf`, PID 144 |
 | Segment de code de `CautionConfig.so` | `0x77fe000`–`0x7977000` |
 | Octet du sélecteur en mémoire | `0x7906cb0` (décimal 126905520) |
-| Boîtier | `192.168.0.30`, telnet 23, adb 5555 |
+| Boîtier | adresse donnée par le Wi-Fi (exemple du 6 déc. : `192.168.0.30`), telnet 23, adb 5555 |
 | Carte | `/mnt/sdcard/DCIM/100MSDCF/` par adb ; depuis telnet, montage FUSE `/android/mnt/sdcard` (accès non confirmé) |
 | Montages vus depuis le shell telnet | `/tmp` = `/dev/nflasha10`, `/setting` = `/dev/nflasha2`, `/log` = `/dev/nflasha11`, `/system` = `/dev/dnflasha3` (vfat) ; `/android/data` = `/dev/nflasha17` ; tmpfs et FUSE sous `/android/mnt` |
 | Binaires utiles | `/usr/bin/bk.elf`, `/usr/bin/ulogio.elf` |

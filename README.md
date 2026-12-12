@@ -68,8 +68,12 @@ Confirmed on a real HX400V (firmware 2.10) on 6 and 9 December 2026.
 
 ## Quick start
 
-**Prerequisites:** an HX400V jailbroken with OpenMemories: Tweak, with telnet active, on the same
-network as your computer. See [docs/02](docs/02-prerequis-et-connexion.md). **Back up your full
+**Prerequisites:** an HX400V jailbroken with OpenMemories: Tweak. In the app, on the Developer
+tab, turn on **Wi-Fi**, **Telnet** (port 23, the port these tools use) and **ADB** (port 5555,
+to see the files on the card). Join the camera to the same Wi-Fi as the computer: the router
+then gives it an address. `192.168.0.30` in the examples is one network's address. Yours depends
+on your network setup, and it changes. See
+[docs/02](docs/02-prerequis-et-connexion.md). **Back up your full
 backup store first** ([docs/03](docs/03-activer-le-raw.md)).
 
 **Easiest — the control panel** (a page in your browser: see the camera's state, tick what you want,
@@ -79,8 +83,8 @@ click Patch):
 ./panneau.sh 192.168.0.30
 ```
 
-Then open `http://127.0.0.1:8765/` if it doesn't open by itself. Replace `192.168.0.30` with your
-camera's address.
+Then open `http://127.0.0.1:8765/` if it doesn't open by itself. Replace `192.168.0.30` with the
+address the Wi-Fi gave your camera.
 
 **Command line:**
 
